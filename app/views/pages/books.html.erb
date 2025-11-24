@@ -1,0 +1,24 @@
+<h1>Book Collection</h1>
+
+<p>Welcome to our book collection page!</p>
+
+<div class="books-list">
+  <% @books.each do |book| %>
+    <div class="book-item">
+      <h3><%= book[:title] %></h3>
+      <p>Author: <%= book[:author] %></p>
+    </div>
+  <% end %>
+</div>
+
+<style>
+  .books-list {
+    margin-top: 20px;
+  }
+  .book-item {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+  }
+</style>
