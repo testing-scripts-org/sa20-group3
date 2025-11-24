@@ -1,24 +1,51 @@
-# README
+# SA20 Group 3 Project - Feature Branch
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+This is the **amazing** feature branch with exciting new capabilities!
 
-Things you may want to cover:
+## Project Overview
+This Rails application is being developed by SA20 Group 3 for our awesome project.
 
-* Ruby version
+## Setup Instructions
 
-* System dependencies
+### Ruby version
+- Ruby 3.3.6
+- Rails 7.1.5+
 
-* Configuration
+### System dependencies
+- PostgreSQL database
+- Node.js for asset compilation
+- Redis (optional, for caching)
 
-* Database creation
+### Configuration
+Run the following commands:
+```bash
+bundle install
+rails db:create
+rails db:migrate
+rails db:seed
+```
 
-* Database initialization
+### Running the Application
+```bash
+rails server
+```
 
-* How to run the test suite
+### Test Suite
+```bash
+rails test
+rails test:system
+```
 
-* Services (job queues, cache servers, search engines, etc.)
+## New Features in This Branch
+- Enhanced authentication system
+- User dashboard improvements
+- API endpoints for mobile app
+- Performance optimizations
 
-* Deployment instructions
+## Deployment
+Contact the DevOps team for deployment instructions.
 
-* ...
+## Team Members
+- Developer 1
+- Developer 2
+- Developer 3

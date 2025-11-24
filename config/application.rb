@@ -21,7 +21,29 @@ module GithubCollab
     # These settings can be overridden in specific environments using the files
     # in config/environments, which are processed later.
     #
-    # config.time_zone = "Central Time (US & Canada)"
-    # config.eager_load_paths << Rails.root.join("extras")
+    # Set time zone
+    config.time_zone = "Pacific Time (US & Canada)"
+    config.active_record.default_timezone = :local
+
+    # API configuration
+    config.api_only = false
+    config.middleware.use ActionDispatch::Flash
+
+    # CORS configuration for API
+    config.middleware.insert_before 0, Rack::Cors do
+      allow do
+        origins '*'
+        resource '*', headers: :any, methods: [:get, :post, :patch, :put, :delete, :options]
+      end
+    end
+
+    # Background job configuration
+    config.active_job.queue_adapter = :sidekiq
+
+    # Custom generators configuration
+    config.generators do |g|
+      g.test_framework :rspec
+      g.fixture_replacement :factory_bot, dir: 'spec/factories'
+    end
   end
 end
